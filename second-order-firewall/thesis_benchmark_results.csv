@@ -1,0 +1,4 @@
+Architecture,Accuracy (%),Precision (%),Recall (%),F1-Score (%),Avg Latency (ms),TP,FP,TN,FN
+1. Regex Heuristic Only,76.67,100.0,53.33,69.57,0.04,8,0,15,7
+2. Pure DeBERTa-v3 ML Only,100.0,100.0,100.0,100.0,350.32,15,0,15,0
+3. Proposed Hybrid Firewall (Regex + ML),100.0,100.0,100.0,100.0,260.86,15,0,15,0

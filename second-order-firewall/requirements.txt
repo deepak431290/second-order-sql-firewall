@@ -1,0 +1,7 @@
+streamlit
+sqlglot
+groq
+python-dotenv
+transformers
+torch
+pandas
